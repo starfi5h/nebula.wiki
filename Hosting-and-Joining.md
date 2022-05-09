@@ -1,13 +1,13 @@
 # Joining 
-Players wishing to join a game may do so in multiple ways:
+Players wishing to join a game can join by IP or by Discord rich presence (Nebula v0.8.7+).  
 
-### Join by IP
+## Join by IP
 
 Go to Multiplayer -> Join Game, then enter the IP address of Host. If the port is not specified, it would use default port 8469.  
 ![join1](https://user-images.githubusercontent.com/50672801/167404644-d2e519f7-c1b8-42d0-a186-3c2485ffbf89.jpg)
 
 
-### Join by Discord rich presence
+## Join by Discord rich presence 
 
 You can accept an invitation from Host, or send Host a request to join the game. See [discord rich presence](https://discord.com/rich-presence) for more info. 
 
@@ -33,21 +33,36 @@ If the host is behind NAT, it would need to do NAT traversal. Below are some met
 If the router doing NAT is accessible, you can do port-forwarding.  Once you forward the port, you can use `/info` (or online port check tool) to check the port status, it should show `Port status: Open`.  
 
 ## Reverse proxy
-### Ngrok
-The mod has build-in Ngrok support. By enabling the option and typing in Ngrok token, the game will download Ngrok to the mod folder when hosting for the first time. After installation is completed, type `/info` in chat then copy Ngrok address. The clients can now join by inputting the Ngrok address.  
-For free account Ngrok address will be reset each time, and has limited bandwidth and usage too.  
+Ngrok (Nebula 0.8.7+), FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp))
 
-### FRP
-[Fast Reverse Proxy](https://github.com/fatedier/frp).
+### Ngrok  
+![ngrok option](https://user-images.githubusercontent.com/50672801/167422030-9861bd81-0813-4084-a194-8c5be5b2d714.jpg)  
+After v0.8.7, Nebula has build-in Ngrok support. By enabling the option and typing in Ngrok token in settings, the game will download Ngrok to the mod folder when hosting for the first time. After installation is completed, type `/info` in chat then copy Ngrok address. The clients can now join by inputting the Ngrok address.  
+You can set Ngrok region in nebula config file.  
+![ngrok-1](https://user-images.githubusercontent.com/50672801/167423326-795c8833-b8c8-44ad-b75f-77cbb45d7aba.jpg)
+
+Note: For free account Ngrok address will be reset each time when game restart, and has limited bandwidth and usage.  
 
 ## VPN
 You can also use VPN services such as Zerotier, Radmin or Hamachi.  
   
 ### ZeroTier
-[How to Create a VPN tunnel with ZeroTier (Windows)](https://support.paperspace.com/hc/en-us/articles/115004997928-How-to-Create-a-VPN-tunnel-with-ZeroTier-Windows-) is a tutorial on paperspace. For the latest version the difference is that in step 5 and 6 you'll need to open the control panel and enter Network ID there.
+[How to Create a VPN tunnel with ZeroTier (Windows)](https://support.paperspace.com/hc/en-us/articles/115004997928-How-to-Create-a-VPN-tunnel-with-ZeroTier-Windows-) is a tutorial on paperspace. For the latest version the difference is that in step 5 and 6 you'll need to open the control panel and enter Network ID there.  
+  
+Start ZeroTier app, click Open Control panel  
+![zeroTier1](https://user-images.githubusercontent.com/50672801/167428217-55004de2-8b82-44cd-a689-8e1395ddf2b9.jpg)  
+
+Enter network Network ID in input field below. After joining, the device will get a managed IP.  
+![zerorTier3a](https://user-images.githubusercontent.com/50672801/167436907-646b48ce-c323-41ef-9274-390bb6167e57.jpg)  
+
+If network is private, the network owner need to go to ZeroTier Central and click Auth button to approve each device.  
+![zeroTier5a](https://user-images.githubusercontent.com/50672801/167436938-f7167dac-b08a-4dca-b09c-5e52f343a1c7.jpg)  
+After joining the network, the client can now join the game by host's managed IP.  
+
 
 
 # Reference
 
+[How to Port Forward – General Guide to Multiple Router Brands](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/)  
 [戴森球计划FRP联机教程](https://www.bilibili.com/video/BV1gF41147Q6) - 14 minutes video for FRP  
-[來試試 ZeroTier One 吧！ | Minecraft 開服教學](https://youtu.be/GGoKI3rDACk) - 3 minutes video for ZeroTierOne  
+[連線到Minecraft基岩版伺服器：使用ZeroTier建立虛擬區域網路](https://youtu.be/r4k-sk-CXi0) - 3 minutes video for ZeroTierOne v1.8.3  
