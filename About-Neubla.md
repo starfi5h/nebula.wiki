@@ -4,15 +4,19 @@
 
 ### Lobby
 ![lobby](https://user-images.githubusercontent.com/50672801/167524274-16137d40-b82c-46a4-a89b-0638612bc4be.gif)  
-When a player first time joining the multiplayer game, he can choose which planet to start.    
+When a player first time joining the multiplayer game, he can choose which planet to start.  
+Click on any star to bring up the solar system preview. From there click on any planet to bring up its details.  
+By clicking a planet again while having its detail panel open will set it as birth planet.  
 
 ### Chat system
 ![chat](https://user-images.githubusercontent.com/50672801/167531851-3e1fa1e1-90ef-43ea-9e49-3ba045468b50.jpg)  
 A chat window to let players communicate or type in commands.  
+Default hotkey `Alt + ~` to toggle, `Esc` to close.  See chat wiki page for commands and settings.
 
 ### Error copy & close button  
 ![error](https://user-images.githubusercontent.com/50672801/167530732-a5833b2a-2f8f-4985-80e1-bfb810621074.png)  
-When an error occurs, it will show the currently running mods. User can click Copy button to copy and close the error message.  
+When an error occurs, it will show the currently running mods.  
+User can click Copy button to copy and close the error message.  
 
 ## Shared resource
 
