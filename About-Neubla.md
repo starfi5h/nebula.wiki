@@ -20,30 +20,30 @@ User can click Copy button to copy and close the error message.
 
 ## Shared resource
 
-**Sync research progress**  
-Tech is shared between all players. Hash contribute by mecha lab will add up together on Host.  
+**- Sync research progress**  
+Tech is shared between all players. Manual research by `MechaLab` still requires all items, only Hash contributed are added up and synced.  
 
-**Sync milestone**  
+**- Sync milestone**  
 Record by the first player unlocks the milestone.  
 
-**Sync soil (optional)**  
+**- Sync soil (optional)**  
 The option can only be changed before the multiplayer game start.  
 When enabled, all players will share a public pool of soil. Build actions will add/take soil from the public pool.  
 When a player joins/leaves, he will bring/take his share of soil.  
 
-**Sync UPS (optional)**  
+**- Sync UPS (optional)**  
 By enabling the option, the client will try to make the game run at the same speed of Host to prevent desync.  
 When using with BulletTime mod, the support UPS can go up to 240, down to 0 (pause).  
 
-## Limit
+## Limitation
 
-**Save**  
+**- Save**  
 Because Clinet don't have the whole data, it can't save the game. Only Host is able to save.  
 
-**Metadata**
+**- Metadata**  
 Right now only Host can spend Metadata.  
 
-**Milkway**
+**- Milkway**  
 Milkway is not available in multiplayer game.  
 
 
