@@ -1,15 +1,18 @@
-# Chat & Commnad
-![3516479077bb8b2695ce9d2229d851f0](https://user-images.githubusercontent.com/50672801/167524496-56b5b6da-f343-4135-b719-6f4f1ae7edb8.jpg)
-
-### Settings
-
-### Commands
-
 # Features
 
-## Lobby
+## Extra functions
+
+### Lobby
 ![lobby](https://user-images.githubusercontent.com/50672801/167524274-16137d40-b82c-46a4-a89b-0638612bc4be.gif)  
 When a player first time joining the multiplayer game, he can choose which planet to start.    
+
+### Chat system
+![chat](https://user-images.githubusercontent.com/50672801/167531851-3e1fa1e1-90ef-43ea-9e49-3ba045468b50.jpg)  
+A chat window to let players communicate or type in commands.  
+
+### Error copy & close button  
+![error](https://user-images.githubusercontent.com/50672801/167530732-a5833b2a-2f8f-4985-80e1-bfb810621074.png)  
+When an error occurs, it will show the currently running mods. User can click Copy button to copy and close the error message.  
 
 ## Shared resource
 
@@ -45,6 +48,10 @@ Milkway is not available in multiplayer game.
 
 Nebula uses Client-server architecture, syncs some of the game states.
 
+## Mod data
+The data of players is stored in `[saveName].server` in the same folder of game save.  
+Client's key location is `[userName]\Documents\Dyson Sphere Program\player.key`  
+
 ## Dynamic loading/unloading data  
 Because game save can be quite huge (>1GB), client will only request a small part of local data from the host. Global data will be synced by event trigger.  
 
@@ -56,6 +63,6 @@ Because game save can be quite huge (>1GB), client will only request a small par
 - Load when client arrives on a new star system, or change view star in `DysonEditor`.
 - Unload when client leave the star system.  
 
-## Mod data
-The data of players is stored in `[saveName].server` in the same folder of game save.  
-Client's key location is `[userName]\Documents\Dyson Sphere Program\player.key`
+### `PlanetData`
+- Load when client arrives on a new star system.  
+
