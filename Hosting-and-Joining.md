@@ -1,5 +1,5 @@
 # Joining 
-Players wishing to join a game can join by IP or by Discord rich presence (Nebula v0.8.7+).  
+Players wishing to join a game can join by IP or by Discord rich presence (Nebula 0.8.7+).  
 
 ## Join by IP
 
@@ -35,7 +35,7 @@ If the host is behind NAT, it would need to do NAT traversal. Below are some met
 If the router doing NAT is accessible, you can do port-forwarding.  Once you forward the port, you can use `/info` (or online port check tool) to check the port status, it should show `Port status: Open`.  
 
 ## Reverse proxy
-Ngrok (Nebula 0.8.7+), FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp))
+Ngrok (Nebula 0.8.7+), FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp)) have some success reports.  
 
 ### Ngrok  
 After v0.8.7, Nebula has build-in Ngrok support. By enabling the option, the game will download Ngrok to the mod folder when hosting for the first time.  
@@ -75,5 +75,6 @@ After joining the network, the client can now join the game by host's managed IP
 
 # Reference
 
+[Factior wiki - Multiplayer](https://wiki.factorio.com/Multiplayer) - Joining a Multiplayer game section   
 [戴森球计划FRP联机教程](https://www.bilibili.com/video/BV1gF41147Q6) - 14 minutes video for FRP  
 [連線到Minecraft基岩版伺服器：使用ZeroTier建立虛擬區域網路](https://youtu.be/r4k-sk-CXi0) - 3 minutes video for ZeroTierOne v1.8.3  
