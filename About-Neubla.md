@@ -20,30 +20,30 @@ User can click Copy button to copy and close the error message.
 
 ## Shared resource
 
-### Sync research progress  
+**Sync research progress**  
 Tech is shared between all players. Hash contribute by mecha lab will add up together on Host.  
 
-### Sync milestone
+**Sync milestone**  
 Record by the first player unlocks the milestone.  
 
-### Sync soil (optional)  
+**Sync soil (optional)**  
 The option can only be changed before the multiplayer game start.  
 When enabled, all players will share a public pool of soil. Build actions will add/take soil from the public pool.  
 When a player joins/leaves, he will bring/take his share of soil.  
 
-### Sync UPS (optional)  
+**Sync UPS (optional)**  
 By enabling the option, the client will try to make the game run at the same speed of Host to prevent desync.  
 When using with BulletTime mod, the support UPS can go up to 240, down to 0 (pause).  
 
 ## Limit
 
-### Save
+**Save**  
 Because Clinet don't have the whole data, it can't save the game. Only Host is able to save.  
 
-### Metadata
+**Metadata**
 Right now only Host can spend Metadata.  
 
-### Milkway
+**Milkway**
 Milkway is not available in multiplayer game.  
 
 
@@ -59,14 +59,14 @@ Client's key location is `[userName]\Documents\Dyson Sphere Program\player.key`
 ## Dynamic loading/unloading data  
 Because game save can be quite huge (>1GB), client will only request a small part of local data from the host. Global data will be synced by event trigger.  
 
-### `PlanetFactory`
+**`PlanetFactory`**
 - Load when client arrives on a new planet. 
 - Unload when client leave the star system.  
 
-### `DysonSphere` 
+**`DysonSphere`**
 - Load when client arrives on a new star system, or change view star in `DysonEditor`.
 - Unload when client leave the star system.  
 
-### `PlanetData`
+**`PlanetData`**
 - Load when client arrives on a new star system.  
 
