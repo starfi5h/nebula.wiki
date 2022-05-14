@@ -1,5 +1,5 @@
 # Joining 
-Players wishing to join a game can join by IP or by Discord rich presence (Nebula 0.8.7+).  
+Players wishing to join a game can join by IP, or by Discord rich presence after Nebula 0.8.7.  
 
 ## Join by IP
 
@@ -35,28 +35,29 @@ If the host is behind NAT, it would need to do NAT traversal. Below are some met
 If the router doing NAT is accessible, you can do port-forwarding.  Once you forward the port, you can use `/info` (or online port check tool) to check the port status, it should show `Port status: Open`.  
 
 ## Reverse proxy
-Ngrok (Nebula 0.8.7+), FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp)) have some success reports.  
+After v0.8.7, Nebula has build-in [Ngrok](https://ngrok.com/) support. Other options like FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp)) can work too.  
 
 ### Ngrok  
-After v0.8.7, Nebula has build-in Ngrok support. By enabling the option, the game will download Ngrok to the mod folder when hosting for the first time.  
-![ngrok option](https://user-images.githubusercontent.com/50672801/167422030-9861bd81-0813-4084-a194-8c5be5b2d714.jpg)  
+In Settings -> Multiplayer -> Nework, there are Ngrok options:  
+- Enable Ngrok support:  When enabled, the game will try to start up Ngrok. It will download Ngrok to the mod folder when hosting for the first time.  
+- Ngrok Authtoken: By registering in Ngrok, you'll get an authtoken. Copy and paste it here.  
+- Ngrok Regions: Available regions are us, eu, au, ap, sa, jp, in.   
   
+![ngrok-2](https://user-images.githubusercontent.com/50672801/168419788-8ed79a11-231f-4e9f-99b8-38014ba54307.jpg)
+
 After installation is completed, type `/info` in chat then copy Ngrok address. The clients can now join by inputting the Ngrok address.  
 ![info2](https://user-images.githubusercontent.com/50672801/167519193-8318f694-a51b-46fd-86c3-2a51849612ae.jpg)
-
-You can set Ngrok region in nebula config file. Available regions: us, eu, au, ap, sa, jp, in.   
-![ngrok-1](https://user-images.githubusercontent.com/50672801/167423326-795c8833-b8c8-44ad-b75f-77cbb45d7aba.jpg)
 
 Note: For free Ngrok account the address will be reset each time Host disconnects, and has limited bandwidth and usage.  
 
 ## VPN
-You can also use VPN services such as Radmin, Zerotier or Hamachi.  
+There are many VPN services, such as [Radmin](https://www.radmin-vpn.com/), [Zerotier](https://www.zerotier.com/) or [Hamachi](https://www.vpn.net/).  
+If you're using VPN, port checker won't work to determine if the connection is sucessful.  
+
 ### Radmin
 Open Radmin app and go Network -> Create New Network, and set name and password.  
 Let Client joins the network, then Client can connect by the IP shown in Radmin.  
 ![After connection](https://user-images.githubusercontent.com/50672801/167518218-a77213db-a792-4164-b23e-8aaa0066a2f5.jpg)
-
-
 
 ### ZeroTier
 [How to Create a VPN tunnel with ZeroTier (Windows)](https://support.paperspace.com/hc/en-us/articles/115004997928-How-to-Create-a-VPN-tunnel-with-ZeroTier-Windows-) is a tutorial on paperspace. For the latest version the difference is that in step 5 and 6 you'll need to open the control panel and enter Network ID there.  
