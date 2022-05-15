@@ -34,14 +34,20 @@ If the host is behind NAT, it would need to do NAT traversal. Below are some met
 [How to Port Forward – General Guide to Multiple Router Brands](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/)  
 If the router doing NAT is accessible, you can do port-forwarding.  Once you forward the port, you can use `/info` (or online port check tool) to check the port status, it should show `Port status: Open`.  
 
+### UPnP/NAT-PMP support
+- `Enable UPnp/Pmp support` - When enable, it will try use [Open.NAT](https://github.com/lontivero/Open.NAT) to forward port if your NAT devices support UPNP (Universal Plug & Play) and/or PMP (Port Mapping Protocol).  
+  
+![upnp-pmp](https://user-images.githubusercontent.com/50672801/168454976-cf7192fc-639f-4af4-aa7a-bb14240505d4.jpg)
+
+
 ## Reverse proxy
 After v0.8.7, Nebula has build-in [Ngrok](https://ngrok.com/) support. Other options like FRP ([Fast Reverse Proxy](https://github.com/fatedier/frp)) can work too.  
 
-### Ngrok  
+### Ngrok support 
 In Settings -> Multiplayer -> Nework, there are Ngrok options:  
-- Enable Ngrok support:  When enabled, the game will try to start up Ngrok. It will download Ngrok to the mod folder when hosting for the first time.  
-- Ngrok Authtoken: By registering in Ngrok, you'll get an authtoken. Copy and paste it here.  
-- Ngrok Regions: Available regions are us, eu, au, ap, sa, jp, in.   
+- `Enable Ngrok support`:  When enabled, the game will try to start up Ngrok. It will download Ngrok to the mod folder when hosting for the first time.  
+- `Ngrok Authtoken`: By registering in Ngrok, you'll get an authtoken. Copy and paste it here.  
+- `Ngrok Regions`: Available regions are us, eu, au, ap, sa, jp, in.   
   
 ![ngrok-2](https://user-images.githubusercontent.com/50672801/168419788-8ed79a11-231f-4e9f-99b8-38014ba54307.jpg)
 
