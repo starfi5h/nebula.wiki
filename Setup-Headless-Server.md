@@ -1,4 +1,3 @@
-# Headless Server (Host)
 After Nebula 0.8.7, Nebula can run in headless mode ([#62](https://github.com/hubastard/nebula/pull/62), [#553](https://github.com/hubastard/nebula/pull/553))  
 The following are steps to run it.  
 
@@ -48,7 +47,7 @@ When server has `EnableRemoteSaveAccess` enabled, clients can use following comm
 |`/server save [saveName]`|`/server save save1`| Save current game as [saveName]. If saveName is not specify, it will save to `_lastexit_`. |
 |`/server load <saveName>`|`/server load save1`| Load game from `saveName`. Current game will be save to `_lastexit_` before restart. |
 
-# Demo
+## Demo
 
 [Headless server and a client](https://streamable.com/gkp5o1)  
 Check [How to run 2 game instances on the same computer](https://github.com/hubastard/nebula/wiki/Setting-up-a-development-environment#how-to-run-2-game-instances-on-the-same-computer) to run multiple instances of DSP.
