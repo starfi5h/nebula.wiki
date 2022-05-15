@@ -15,7 +15,7 @@ The dedicated server can be started from the command line by:
 `./DSPGAME.exe -batchmode -nographics -server -load "asd"`  
 Where "asd" is the name of the savefile.  
 
-### [Unity command line arguments](https://docs.unity3d.com/2019.4/Documentation/Manual/PlayerCommandLineArguments.html)
+### [Unity CLI arguments](https://docs.unity3d.com/2019.4/Documentation/Manual/PlayerCommandLineArguments.html)
 
 | Command     | Details |
 |-------------|---------|
@@ -23,7 +23,7 @@ Where "asd" is the name of the savefile.
 |`-nographics`| When you use this argument in batch mode, Unity doesn’t initialize a graphics device. |
 |`-logFile <pathname>`| Specify where Unity writes the Editor or Windows/Linux/OSX standalone log file. |
 
-### Nebula mod command line arguments  
+### Nebula CLI arguments  
 
 | Command     | Details |
 |-------------|---------|
