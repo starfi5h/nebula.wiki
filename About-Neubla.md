@@ -48,7 +48,7 @@ Milkway is not available in multiplayer game.
 
 
 
-# Detail
+# How Nebula work
 
 Nebula uses Client-server architecture, syncs some of the game states.
 
@@ -70,3 +70,34 @@ Because game save can be quite huge (>1GB), client will only request a small par
 **`PlanetData`**
 - Load when client arrives on a new star system.  
 
+## Detials
+Here is a short list of what is currently implemented
+
+- [x] Server / Client communication
+- [x] Custom Multiplayer menu in-game
+- [x] Custom Config settings in-game
+- [x] Player Movement syncing 
+- [x] Player VFX syncing (jetpack, torch, ...)
+- [x] Player SFX syncing (footsteps sound, torch sound, ...)
+- [x] Player mecha appearance syncing
+- [x] Game Time syncing
+- [x] Universe settings syncing
+- [x] Client planet loading from server
+- [x] Planet vegetation mining syncing
+- [x] Planet resources syncing
+- [x] Build preview syncing
+- [x] Entity creation syncing
+- [x] Entity desctruction syncing
+- [x] Entity upgrade syncing
+- [x] Dyson spheres syncing
+- [x] Researches syncing
+- [x] Factories statistics syncing
+- [x] Containers inventory syncing
+- [x] Building Interaction syncing
+- [x] Belts syncing
+- [x] Dropped items syncing
+- [x] Interstellar Station syncing
+- [x] Vessels position syncing
+- [x] Foundation syncing (terrain deformation)
+- [x] Server state persistence
+- [ ] Power network syncing
