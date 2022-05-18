@@ -9,11 +9,15 @@ If you only has one Steam account, you can setup [Steam Offline Mode](/https://h
 
 Create a [steam_appid.txt](https://github.com/starfi5h/nebula/files/8694015/steam_appid.txt) file in the root of the game directory (next to DSPGame.exe) with the text `1366540`. Now you can run the game from exe.  
 
+### Mod Manager
+I you're using mod manager, you can go to Settings -> Debugging -> Set launch parameters to set the following command line.  
+For example, `-batchmode -nographics -server -load save1`  
+Config file can be found in Config editor -> find BepInEx\config\nebula.cfg
 
 ## Command Line
 The dedicated server can be started from the command line by:  
-`./DSPGAME.exe -batchmode -nographics -server -load "asd"`  
-Where "asd" is the name of the savefile.  
+`./DSPGAME.exe -batchmode -nographics -server -load save1`  
+Where `save1` is the name of the savefile.  
 
 ### [Unity CLI arguments](https://docs.unity3d.com/2019.4/Documentation/Manual/PlayerCommandLineArguments.html)
 
@@ -49,5 +53,5 @@ When server has `EnableRemoteSaveAccess` enabled, clients can use following comm
 
 ## Demo
 
-[Headless server and a client](https://streamable.com/gkp5o1)  
+[Headless server and a client, test chat commands](https://streamable.com/gkp5o1)  
 Check [How to run 2 game instances on the same computer](https://github.com/hubastard/nebula/wiki/Setting-up-a-development-environment#how-to-run-2-game-instances-on-the-same-computer) to run multiple instances of DSP.
